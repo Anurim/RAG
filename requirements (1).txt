@@ -1,0 +1,28 @@
+# Core: Qdrant, file reading and the web API
+qdrant-client>=1.17
+openai>=2.0
+requests
+pillow
+pdfplumber
+python-docx
+python-pptx
+openpyxl
+fastapi
+uvicorn
+networkx
+
+# Tests
+pytest
+
+# Optional. See README.md
+# pinecone>=11
+# psycopg[binary]
+# pgvector
+# pixeltable-pgserver
+# pymilvus
+# milvus-lite
+# neo4j
+# ragas
+# deepeval
+# langfuse
+# arize-phoenix-client
